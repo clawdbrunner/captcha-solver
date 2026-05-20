@@ -1,5 +1,7 @@
 # CAPTCHA Solver — CloakBrowser + 2Captcha/CapSolver
 
+![CAPTCHA Solver](captcha-solver-banner.jpg)
+
 Three-layer CAPTCHA handling for browser automation. Prevents most CAPTCHAs, solves the rest.
 
 ## Architecture
